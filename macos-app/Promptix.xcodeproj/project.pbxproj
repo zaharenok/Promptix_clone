@@ -1,0 +1,20 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		PromptiXApp.swift in Sources
+		ContentView.swift in Sources
+		PromptView.swift in Sources
+		SettingsView.swift in Sources
+	};
+	rootObject = Promptix;
+	buildSettings = {
+		PRODUCT_NAME = Promptix;
+		PRODUCT_BUNDLE_IDENTIFIER = com.promptix.app;
+		SWIFT_VERSION = 5.0;
+		MACOSX_DEPLOYMENT_TARGET = 13.0;
+	};
+}
